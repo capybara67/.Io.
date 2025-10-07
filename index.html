@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capybara Token ($CAPY) Presale - The Friendliest Crypto Launch</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --capy-primary: #8B5CF6; /* Violet-500 (Friendly Primary) */
+            --capy-secondary: #FDE047; /* Yellow-300 (Accent) */
+            --capy-dark: #1E293B; /* Slate-800 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--capy-dark);
+        }
+        .capy-btn {
+            background-color: var(--capy-primary);
+            transition: all 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .capy-btn:hover {
+            background-color: #7C3AED;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+        .capy-card {
+            background-color: #2D3748; /* Slightly lighter dark background */
+            border: 1px solid #4A5568;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #FDE047 0%, #FBBF24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+
+    <div id="messageBox" class="fixed top-4 right-4 z-50 p-4 rounded-lg shadow-xl text-sm hidden transition-opacity duration-300"></div>
+
+    <!-- Header -->
+    <header class="bg-gray-900 border-b border-gray-700 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-white">
+                <span class="gradient-text">CAPYBARA</span>
+                <span class="text-lg text-gray-400 font-normal">Token</span>
+            </h1>
+            <nav class="hidden md:flex space-x-6 text-sm items-center">
+                <a href="#buy" class="hover:text-yellow-300 transition duration-150">Buy Presale</a>
+                <a href="#tokenomics" class="hover:text-yellow-300 transition duration-150">Tokenomics</a>
+                <a href="#utility" class="hover:text-yellow-300 transition duration-150">Utility</a>
+                <a href="#faq" class="hover:text-yellow-300 transition duration-150">FAQ</a>
+                <!-- Social Links in Header -->
+                <a href="https://t.me/capybara05789" target="_blank" aria-label="Join our Telegram" class="text-gray-400 hover:text-violet-400 transition duration-150">
+                    <!-- Paper Plane Icon for Telegram -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 7L10 22l-1-7-7-1zm5 5 7-7"/></svg>
+                </a>
+                <a href="https://x.com/Xcapycoin?t=ZNEpBEy7V9BbaW_RcuMGtQ&s=09" target="_blank" aria-label="Follow us on X (Twitter)" class="text-gray-400 hover:text-violet-400 transition duration-150">
+                    <!-- Twitter (X) Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2 1.7-1.4 1.7-2.6 1.7-2.6S8.9 14.1 6 12.6c.1-2.6 1.2-4.8 3-6.1 1.8-1.3 3-1.6 3-1.6 1.7 1.2 3.1 2.8 3.1 2.8s-.2-.3.3-1.4c.5-1.1 1.7-2 3-2z"/></svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Hero Section & Presale Buy Box -->
+        <section id="buy" class="text-center py-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="inline-block px-4 py-2 mb-4 rounded-full bg-violet-900 bg-opacity-30 text-violet-300 text-sm font-medium border border-violet-700">
+                    50X Launch Confirmed for Presale Buyers!
+                </div>
+                <h2 class="text-4xl sm:text-6xl font-black mb-4 leading-tight">
+                    Join the <span class="gradient-text">Capybara</span> Presale!
+                </h2>
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Secure your $CAPY tokens at the lowest price before the official listing. The friendliest opportunity in crypto.
+                </p>
+            </div>
+
+            <!-- Presale Details Card -->
+            <div class="capy-card rounded-2xl shadow-2xl p-6 md:p-10 max-w-xl mx-auto">
+                <div class="flex justify-between items-center mb-6 border-b border-gray-700 pb-4">
+                    <p class="text-2xl font-bold">Current Price:</p>
+                    <p class="text-3xl font-extrabold text-green-400">$0.005</p>
+                </div>
+                
+                <!-- Countdown Timer -->
+                <p class="text-gray-400 mb-2 font-medium">Presale Ends In:</p>
+                <div id="countdown" class="flex justify-center space-x-4 mb-8">
+                    <!-- Timer segments will be inserted here by JavaScript -->
+                </div>
+
+                <!-- Presale Progress Bar (Mock) -->
+                <div class="mb-8">
+                    <p class="flex justify-between text-sm font-medium mb-1">
+                        <span>Stage 1 Progress: 75%</span>
+                        <span>$375,000 / $500,000</span>
+                    </p>
+                    <div class="w-full bg-gray-700 rounded-full h-3">
+                        <div class="bg-yellow-400 h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <!-- How to Buy Instruction -->
+                <p class="text-lg font-semibold mb-4 text-center text-yellow-300">
+                    Send BNB, ETH, or SOL to the corresponding official address below:
+                </p>
+                
+                <!-- Payment Selection (Mobile focused scrollable list) -->
+                <div class="space-y-4 text-left">
+                    
+                    <!-- Payment Option 1: BNB (BEP20) - Focus on BNB/Stablecoins -->
+                    <div class="bg-gray-800 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl mb-3 text-violet-300">BNB (BEP20) / Stablecoins (USDT/USDC)</h4>
+                        <p class="text-sm text-gray-400 mb-2">Use this address only for BNB, USDT, and USDC on Binance Smart Chain (BEP20).</p>
+                        
+                        <div class="relative mb-3">
+                            <input type="text" id="presaleAddress1" readonly value="0xaec8697a8f6ed0972ef620f824e13772d4980000" class="w-full p-3 pr-24 bg-gray-900 border border-gray-700 rounded-lg text-sm truncate">
+                            <button onclick="copyAddress('presaleAddress1')" class="absolute right-1 top-1 capy-btn px-3 py-2 text-xs rounded-lg">
+                                Copy
+                            </button>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                            <div>Min Send: <span class="font-bold text-white">0.01 BNB / 10 USDT</span></div>
+                            <div class="text-right">Receive: <span class="font-bold text-white">2,000 CAPY / $10 USD</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Option 2: ETH (ERC20) - NEW DEDICATED SECTION -->
+                    <div class="bg-gray-800 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl mb-3 text-violet-300">ETH (ERC20) Network</h4>
+                        <p class="text-sm text-gray-400 mb-2">Use this dedicated address only for sending ETH on the Ethereum network (ERC20).</p>
+                        
+                        <div class="relative mb-3">
+                            <input type="text" id="presaleAddressEth" readonly value="0x3A1DB23dF4150818bb34C039557f0f1CE080e1E7" class="w-full p-3 pr-24 bg-gray-900 border border-gray-700 rounded-lg text-sm truncate">
+                            <button onclick="copyAddress('presaleAddressEth')" class="absolute right-1 top-1 capy-btn px-3 py-2 text-xs rounded-lg">
+                                Copy
+                            </button>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                            <div>Min Send: <span class="font-bold text-white">0.002 ETH</span></div>
+                            <div class="text-right">Receive: <span class="font-bold text-white">2,000 CAPY / $10 USD</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Option 3: SOL (Solana Network) -->
+                    <div class="bg-gray-800 p-4 rounded-xl">
+                        <h4 class="font-bold text-xl mb-3 text-violet-300">SOL (Solana Network)</h4>
+                        <p class="text-sm text-gray-400 mb-2">Use this address only for sending SOL on the Solana network.</p>
+                        
+                        <div class="relative mb-3">
+                            <input type="text" id="presaleAddress2" readonly value="8Figy7MrcENsMAvTRwQSFn1end3yPoY3G9PEb6xKCnuE" class="w-full p-3 pr-24 bg-gray-900 border border-gray-700 rounded-lg text-sm truncate">
+                            <button onclick="copyAddress('presaleAddress2')" class="absolute right-1 top-1 capy-btn px-3 py-2 text-xs rounded-lg">
+                                Copy
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4 text-sm text-gray-300">
+                            <div>Min Send: <span class="font-bold text-white">0.04 SOL</span></div>
+                            <div class="text-right">Receive: <span class="font-bold text-white">2,000 CAPY / $10 USD</span></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Support link remains the same -->
+                <p class="text-xs text-red-400 mt-6 font-medium">
+                    ❗️ If you don't receive your tokens within 15 minutes, please contact us via <a href="https://t.me/capybara05789" target="_blank" class="text-violet-400 hover:text-violet-300 underline font-bold">Telegram Support</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Tokenomics & Utility Section -->
+        <section id="tokenomics" class="py-12 md:py-16">
+            <h3 class="text-3xl sm:text-4xl font-bold text-center mb-10">
+                Capybara ($CAPY) Tokenomics
+            </h3>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Token Details Card -->
+                <div class="capy-card rounded-xl p-6 shadow-lg">
+                    <h4 class="text-2xl font-bold mb-4 text-yellow-300">Core Details</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li>Name: <span class="font-semibold text-white">Capybara Token</span></li>
+                        <li>Symbol: <span class="font-semibold text-white">$CAPY</span></li>
+                        <li>Total Supply: <span class="font-semibold text-white">1,000,000,000 CAPY</span></li>
+                        <li>Network: <span class="font-semibold text-white">Binance Smart Chain (BEP20)</span></li>
+                        <li>Contract Address: <span class="font-semibold text-white truncate">0xaec8697a8f6ed0972ef620f824e13772d4980000</span></li>
+                        <li>Listing Price Target: <span class="font-semibold text-green-400">$0.25 (50X Potential)</span></li>
+                    </ul>
+                    <a href="#" class="mt-4 inline-block text-sm text-violet-400 hover:text-violet-300">View On BscScan (Mock Link) &rarr;</a>
+                </div>
+
+                <!-- Utility Card -->
+                <div id="utility" class="capy-card rounded-xl p-6 shadow-lg">
+                    <h4 class="text-2xl font-bold mb-4 text-yellow-300">Capybara Utility</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start">
+                            <span class="text-violet-400 mr-2 text-2xl">&bull;</span>
+                            <div>
+                                <strong class="text-white">Capy-Staking:</strong> Stake $CAPY to earn daily rewards and exclusive NFTs.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-violet-400 mr-2 text-2xl">&bull;</span>
+                            <div>
+                                <strong class="text-white">Community Governance:</strong> Vote on platform development and future integrations.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-violet-400 mr-2 text-2xl">&bull;</span>
+                            <div>
+                                <strong class="text-white">Access to Alpha Group:</strong> Hold a minimum $CAPY to unlock premium trading signals.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Listing Strategy Section -->
+        <section class="py-12 md:py-16 text-center">
+            <h3 class="text-3xl sm:text-4xl font-bold mb-4">
+                Our <span class="text-green-400">50X</span> Launch Strategy
+            </h3>
+            <p class="text-lg text-gray-300 mb-8 max-w-3xl mx-auto">
+                All funds raised in the presale will be locked as initial liquidity, creating massive market depth and ensuring a parabolic price movement at launch.
+            </p>
+
+            <!-- Mock Exchange Listings -->
+            <div class="capy-card p-6 rounded-xl max-w-2xl mx-auto shadow-xl">
+                <p class="text-xl font-semibold mb-6 text-violet-300">Targeted Exchange Listings Q1 2026</p>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="p-3 bg-gray-700 rounded-lg text-sm">MEXC <span class="text-yellow-400 block text-xs">Targeted</span></div>
+                    <div class="p-3 bg-gray-700 rounded-lg text-sm">KuCoin <span class="text-yellow-400 block text-xs">Targeted</span></div>
+                    <div class="p-3 bg-gray-700 rounded-lg text-sm">BitMart <span class="text-yellow-400 block text-xs">Targeted</span></div>
+                    <div class="p-3 bg-gray-700 rounded-lg text-sm">Gate.io <span class="text-yellow-400 block text-xs">Targeted</span></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-700 p-6 mt-12">
+        <div class="container mx-auto text-center text-gray-400 text-sm">
+            <!-- Social Icons in Footer -->
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://t.me/capybara05789" target="_blank" aria-label="Join our Telegram" class="text-gray-300 hover:text-yellow-400 transition duration-150">
+                    <!-- Paper Plane Icon for Telegram -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 7L10 22l-1-7-7-1zm5 5 7-7"/></svg>
+                </a>
+                <a href="https://x.com/Xcapycoin?t=ZNEpBEy7V9BbaW_RcuMGtQ&s=09" target="_blank" aria-label="Follow us on X (Twitter)" class="text-gray-300 hover:text-yellow-400 transition duration-150">
+                    <!-- Twitter (X) Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2 1.7-1.4 1.7-2.6 1.7-2.6S8.9 14.1 6 12.6c.1-2.6 1.2-4.8 3-6.1 1.8-1.3 3-1.6 3-1.6 1.7 1.2 3.1 2.8 3.1 2.8s-.2-.3.3-1.4c.5-1.1 1.7-2 3-2z"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Capybara Token ($CAPY). All Rights Reserved.</p>
+            <p class="mt-2">Disclaimer: Cryptocurrency investments carry significant risk. Only invest what you can afford to lose. This website uses mock data for demonstration purposes.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        // --- Utility Functions ---
+
+        /**
+         * Shows a temporary message box in the top right corner.
+         * @param {string} message - The message to display.
+         * @param {string} type - 'success' or 'error'.
+         */
+        function showMessage(message, type = 'success') {
+            const msgBox = document.getElementById('messageBox');
+            msgBox.textContent = message;
+            msgBox.classList.remove('hidden', 'opacity-0');
+            msgBox.classList.add('opacity-100');
+
+            if (type === 'success') {
+                msgBox.className = msgBox.className.replace(/bg-red-\d+/g, 'bg-green-700');
+                msgBox.classList.add('bg-green-700', 'text-white');
+            } else {
+                msgBox.className = msgBox.className.replace(/bg-green-\d+/g, 'bg-red-700');
+                msgBox.classList.add('bg-red-700', 'text-white');
+            }
+
+            setTimeout(() => {
+                msgBox.classList.remove('opacity-100');
+                msgBox.classList.add('opacity-0');
+                setTimeout(() => {
+                    msgBox.classList.add('hidden');
+                }, 300); // Wait for transition to finish
+            }, 3000);
+        }
+
+
+        /**
+         * Copies the text from a specified input element to the clipboard.
+         * @param {string} elementId - The ID of the input element containing the text.
+         */
+        function copyAddress(elementId) {
+            const copyText = document.getElementById(elementId);
+            
+            // Select the text field
+            copyText.select();
+            copyText.setSelectionRange(0, 99999); // For mobile devices
+
+            try {
+                // Copy the text inside the text field
+                document.execCommand('copy');
+                showMessage('Address copied successfully!', 'success');
+            } catch (err) {
+                console.error('Failed to copy text: ', err);
+                showMessage('Failed to copy. Please copy manually.', 'error');
+            }
+        }
+
+        // --- Countdown Timer Logic ---
+
+        const countdownContainer = document.getElementById('countdown');
+        const endTime = new Date();
+        // Set presale end time 7 days from now (or a mock date)
+        endTime.setDate(endTime.getDate() + 7); 
+
+        function formatTime(unit, label) {
+            return `
+                <div class="p-3 bg-gray-700 rounded-lg shadow-inner w-20">
+                    <div class="text-3xl font-black text-yellow-300" id="${label}">${unit.toString().padStart(2, '0')}</div>
+                    <div class="text-xs text-gray-400 font-medium uppercase mt-1">${label.charAt(0).toUpperCase() + label.slice(1)}</div>
+                </div>
+            `;
+        }
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = endTime - now;
+
+            if (distance < 0) {
+                countdownContainer.innerHTML = '<div class="text-xl text-red-400 font-bold">Presale Ended</div>';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownContainer.innerHTML =
+                formatTime(days, 'days') +
+                formatTime(hours, 'hours') +
+                formatTime(minutes, 'minutes') +
+                formatTime(seconds, 'seconds');
+        }
+
+        // Initial render and interval
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+</body>
+</html>
